@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SOAP - Consumo de Servicios Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Servicios Web SOAP</h1>
+    <p>Protocolo estructurado basado en XML</p>
+</header>
+
+<section>
+
+    <div class="card">
+        <h2>¿Qué es SOAP?</h2>
+        <p>
+            SOAP es un protocolo que permite intercambiar información
+            usando mensajes XML bien estructurados.
+        </p>
+
+        <ul>
+            <li>Alta seguridad</li>
+            <li>Uso de XML</li>
+            <li>Definido por WSDL</li>
+            <li>Común en sistemas bancarios</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Ejemplo SOAP</h2>
+        <p>Este ejemplo muestra cómo funciona el consumo de un servicio web SOAP mediante el envío de un mensaje XML estructurado.
+           La aplicación cliente construye un mensaje SOAP (Envelope y Body) que representa una solicitud específica, 
+           la envía al servidor y espera una respuesta también en formato XML.</p>
+
+        <pre>
+&lt;soap:Envelope&gt;
+  &lt;soap:Body&gt;
+    &lt;getUsuario&gt;
+      &lt;id&gt;1&lt;/id&gt;
+    &lt;/getUsuario&gt;
+  &lt;/soap:Body&gt;
+&lt;/soap:Envelope&gt;
+        </pre>
+    </div>
+
+    <div class="card">
+        <h2>Simulación</h2>
+        <p>En la simulación, el servicio procesa la solicitud y devuelve una respuesta SOAP con los datos solicitados, 
+            lo que permite comprender cómo SOAP utiliza mensajes formales y estandarizados para garantizar 
+            la interoperabilidad entre sistemas, especialmente en entornos empresariales donde la seguridad y 
+            la estructura son fundamentales.</p>
+        <button onclick="consumirSOAP()">Consumir SOAP</button>
+        <pre id="respuesta"></pre>
+    </div>
+
+    <div class="card">
+        <h2>Casos de uso comunes</h2>
+        <ul>
+            <li>Sistemas bancarios y financieros</li>
+            <li>Sistemas Gubernamentales</li>
+            <li>Integración entre Sistemas Empresariales (ERP, CRM)</li>
+            <li>Servicios de Telecomunicaciones</li>
+            <li>Sistemas Heredados (Legacy Systems)</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Aplicciones que usan SOAP y su uso</h2>
+        <p>
+            SOAP se utiliza principalmente en entornos empresariales, 
+            donde se requiere seguridad, confiabilidad y estándares 
+            estrictos.
+        </p>
+        <h3>Bancos y entidades financieras</h3>
+        <ul>
+            <li>Transferencias bancarias</li>
+            <li>Pagos electrónicos</li>
+            <li>Validación de cuentas</li>
+            <li>Procesamiento de transacciones seguras</li>
+        </ul>
+
+        <h3>Sistemas gubernamentales</h3>
+        <ul>
+            <li>Intercambio de datos entre instituciones</li>
+            <li>Servicios de identificación</li>
+            <li>Trámites electrónicos</li>
+            <li>Validación de documentos</li>
+        </ul>
+
+        <h3>Empresas de telecomunicaciones</h3>
+        <ul>
+            <li>Gestión de clientes</li>
+            <li>Facturación</li>
+            <li>Control de servicios</li>
+            <li>Reportes y auditorías</li>
+        </ul>
+    </div>
+
+    <a href="index.html">
+        <button>⬅ Volver</button>
+    </a>
+
+</section>
+
+<footer>
+    © 2026 - Servicios Web | SOAP
+</footer>
+
+<script src="funciones.js"></script>
+</body>
+</html>

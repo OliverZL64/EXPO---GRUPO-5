@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>GraphQL - Consumo de Servicios Web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Servicios Web GraphQL</h1>
+    <p>Consultas flexibles y eficientes</p>
+</header>
+
+<section>
+
+    <div class="card">
+        <h2>¿Qué es GraphQL?</h2>
+        <p>
+            GraphQL es un lenguaje de consultas para APIs que permite al cliente
+            solicitar exactamente los datos que necesita, evitando información innecesaria.
+        </p>
+        <p>
+            A diferencia de REST, GraphQL utiliza un único endpoint y las consultas
+            definen la estructura de la respuesta.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Características principales</h2>
+        <ul>
+            <li>Un solo endpoint</li>
+            <li>Consultas personalizadas</li>
+            <li>Respuestas en formato JSON</li>
+            <li>Menor consumo de ancho de banda</li>
+            <li>Ideal para aplicaciones modernas</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Ejemplo de Consulta GraphQL</h2>
+
+        <pre>
+{
+  usuarios {
+    id
+    nombre
+    correo
+  }
+}
+        </pre>
+
+        <p>Respuesta del servidor:</p>
+
+        <pre>
+{
+  "data": {
+    "usuarios": [
+      { "id": 1, "nombre": "Ana", "correo": "ana@mail.com" },
+      { "id": 2, "nombre": "Luis", "correo": "luis@mail.com" }
+    ]
+  }
+}
+        </pre>
+    </div>
+
+    <div class="card">
+        <h2>Simulación de Consumo</h2>
+        <p>Haz clic para simular una consulta GraphQL:</p>
+
+        <button onclick="consumirGraphQL()">Consumir GraphQL</button>
+
+        <pre id="resultado"></pre>
+    </div>
+
+    <div class="card">
+        <h2>Casos de uso comunes</h2>
+        <ul>
+            <li>Aplicaciones SPA (Angular, React, Vue)</li>
+            <li>Aplicaciones móviles</li>
+            <li>APIs con múltiples clientes</li>
+            <li>Sistemas con muchos datos relacionados</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Aplicciones que usan SOAP y su uso</h2>
+        <p>
+            GraphQL se utiliza en aplicaciones modernas, 
+            con muchos datos y múltiples clientes.
+        </p>
+        <h3>GitHub</h3>
+        <ul>
+            <li>Consultar repositorios</li>
+            <li>Issues y pull requests</li>
+            <li>Estadísticas de proyectos</li>
+            <li>Búsquedas avanzadas</li>
+        </ul>
+
+        <h3>Facebook</h3>
+        <ul>
+            <li>Obtener feeds personalizados</li>
+            <li>Manejar relaciones complejas de datos</li>
+            <li>Optimizar el consumo en apps móviles</li>
+        </ul>
+
+        <h3>Spotify</h3>
+        <ul>
+            <li>Catálogos musicales</li>
+            <li>Recomendaciones</li>
+            <li>Playlists personalizadas</li>
+        </ul>
+    </div>
+
+    <a href="index.html">
+        <button>⬅ Volver</button>
+    </a>
+
+</section>
+
+<footer>
+    © 2026 - Servicios Web | GraphQL
+</footer>
+
+<script src="funciones.js"></script>
+
+</body>
+</html>

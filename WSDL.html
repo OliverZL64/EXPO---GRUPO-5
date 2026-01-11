@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>WSDL - Consumo de Servicios Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>WSDL</h1>
+    <p>Lenguaje de descripción de servicios web</p>
+</header>
+
+<section>
+
+    <div class="card">
+        <h2>¿Qué es WSDL?</h2>
+        <p>
+            WSDL (Web Services Description Language) es un lenguaje basado en XML
+            que se utiliza para describir cómo funciona un servicio web,
+            qué operaciones ofrece y cómo se debe consumir.
+        </p>
+
+        <ul>
+            <li>Define operaciones del servicio</li>
+            <li>Describe mensajes y tipos de datos</li>
+            <li>Indica el protocolo de comunicación</li>
+            <li>Usado principalmente con SOAP</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Estructura básica de un WSDL</h2>
+        <p>
+            Un archivo WSDL actúa como un contrato entre el cliente y el servidor.
+            Define exactamente qué debe enviarse y qué se recibirá.
+        </p>
+
+        <pre>
+&lt;definitions&gt;
+  &lt;types&gt;...&lt;/types&gt;
+  &lt;message&gt;...&lt;/message&gt;
+  &lt;portType&gt;...&lt;/portType&gt;
+  &lt;binding&gt;...&lt;/binding&gt;
+  &lt;service&gt;...&lt;/service&gt;
+&lt;/definitions&gt;
+        </pre>
+    </div>
+
+    <div class="card">
+        <h2>Ejemplo de operación definida en WSDL</h2>
+        <p>
+            Este ejemplo muestra cómo WSDL define una operación llamada
+            <strong>getUsuario</strong>, especificando el mensaje de entrada
+            y salida que utilizará el servicio SOAP.
+        </p>
+
+        <pre>
+&lt;operation name="getUsuario"&gt;
+  &lt;input message="tns:getUsuarioRequest"/&gt;
+  &lt;output message="tns:getUsuarioResponse"/&gt;
+&lt;/operation&gt;
+        </pre>
+    </div>
+
+    <div class="card">
+        <h2>Simulación</h2>
+        <p>
+            En esta simulación se muestra cómo una aplicación cliente
+            interpreta un archivo WSDL para conocer qué operaciones puede
+            consumir y cómo debe estructurar sus mensajes SOAP.
+        </p>
+        <button onclick="analizarWSDL()">Analizar WSDL</button>
+        <pre id="resultado"></pre>
+    </div>
+
+    <div class="card">
+        <h2>Casos de uso comunes</h2>
+        <ul>
+            <li>Integración entre sistemas empresariales</li>
+            <li>Servicios bancarios y financieros</li>
+            <li>Plataformas gubernamentales</li>
+            <li>Sistemas legacy (heredados)</li>
+            <li>Documentación formal de APIs SOAP</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Aplicaciones que usan WSDL</h2>
+        <p>
+            WSDL se utiliza como contrato en sistemas donde es fundamental
+            definir claramente la estructura y reglas del servicio.
+        </p>
+
+        <h3>ERP y CRM (SAP, Oracle, Odoo)</h3>
+        <ul>
+            <li>Definición de servicios internos</li>
+            <li>Integración entre módulos</li>
+            <li>Procesos de negocio críticos</li>
+        </ul>
+
+        <h3>Bancos y financieras</h3>
+        <ul>
+            <li>Contratos de servicios transaccionales</li>
+            <li>Interoperabilidad entre plataformas</li>
+            <li>Auditoría y control de servicios</li>
+        </ul>
+
+        <h3>Gobiernos</h3>
+        <ul>
+            <li>Intercambio de datos oficiales</li>
+            <li>Servicios de validación</li>
+            <li>Trámites electrónicos</li>
+        </ul>
+    </div>
+
+    <a href="index.html">
+        <button>⬅ Volver</button>
+    </a>
+
+</section>
+
+<footer>
+    © 2026 - Servicios Web | WSDL
+</footer>
+
+<script src="funciones.js"></script>
+</body>
+</html>

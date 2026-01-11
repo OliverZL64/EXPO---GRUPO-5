@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>REST - Consumo de Servicios Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Servicios Web REST</h1>
+    <p>Arquitectura ligera basada en HTTP</p>
+</header>
+
+<section>
+
+    <div class="card">
+        <h2>¿Qué es REST?</h2>
+        <p>
+            REST (Representational State Transfer) es un estilo de arquitectura que define cómo 
+            deben comunicarse las aplicaciones a través de la web, utilizando los protocolos estándar de Internet, 
+            especialmente HTTP.
+        </p>   
+        <p> 
+            REST permite que un cliente (navegador, app móvil, sistema) acceda a recursos alojados en 
+            un servidor mediante URLs y usando métodos HTTP bien definidos.
+        </p>
+    </div>
+
+    <div class="card">
+    <h2>Operaciones REST (Métodos HTTP)</h2>
+    <ul>
+        <li><b>GET:</b> Obtener datos</li>
+        <li><b>POST:</b> Enviar o crear datos</li>
+        <li><b>PUT:</b> Actualizar datos existentes</li>
+        <li><b>DELETE:</b> Eliminar datos</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>Ejemplos de Peticiones REST</h2>
+
+    <p><b>GET – Obtener usuarios</b></p>
+    <pre>
+GET https://api.ejemplo.com/usuarios
+    </pre>
+
+    <p><b>POST – Crear usuario</b></p>
+    <pre>
+POST https://api.ejemplo.com/usuarios
+{
+  "nombre": "Ana",
+  "correo": "ana@mail.com"
+}
+    </pre>
+
+    <p><b>PUT – Actualizar usuario</b></p>
+    <pre>
+PUT https://api.ejemplo.com/usuarios/1
+{
+  "nombre": "Ana López"
+}
+    </pre>
+
+    <p><b>DELETE – Eliminar usuario</b></p>
+    <pre>
+DELETE https://api.ejemplo.com/usuarios/1
+    </pre>
+</div>
+
+<div class="card">
+    <h2>Simulación de Métodos REST</h2>
+    <p>Selecciona un método para simular su consumo:</p>
+
+    <button onclick="simularGET()">GET</button>
+    <button onclick="simularPOST()">POST</button>
+    <button onclick="simularPUT()">PUT</button>
+    <button onclick="simularDELETE()">DELETE</button>
+
+    <pre id="resultado-rest"></pre>
+    
+</div>
+
+<div class="card">
+        <h2>Casos de uso comunes</h2>
+        <ul>
+            <li>Aplicaciones web y móviles</li>
+            <li>Sistemas de comercio electrónico</li>
+            <li>Redes sociales</li>
+            <li>APIs públicas</li>
+            <li>Microservicios</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Aplicciones que usan REST y su uso</h2>
+        <h3>Amazon</h3>
+        <ul>
+            <li>Catálogo de productos</li>
+            <li>Gestión de pedidos</li>
+            <li>Carrito de compras</li>
+            <li>Seguimiento de envíos</li>
+        </ul>
+
+        <h3>PayPal</h3>
+        <ul>
+            <li>Procesar pagos</li>
+            <li>Verificar transacciones</li>
+            <li>Autenticación segura</li>
+            <li>Integración con comercios</li>
+        </ul>
+
+        <h3>Instagram</h3>
+        <ul>
+            <li>Obtener publicaciones del feed</li>
+            <li>Cargar perfiles de usuarios</li>
+            <li>Enviar likes y comentarios</li>
+            <li>Autenticación de usuarios</li>
+        </ul>
+    </div>
+
+    <a href="index.html">
+        <button>⬅ Volver</button>
+    </a>
+
+</section>
+
+<footer>
+    © 2026 - Servicios Web | REST
+</footer>
+
+<script src="funciones.js"></script>
+</body>
+</html>
